@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>老朱做饭</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: #f3ede4;
+    color: #1e3652;
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+    position: relative;
+    overflow: hidden;
+  }
+  .art { position: absolute; inset: 0; pointer-events: none; }
+  .shape { position: absolute; mix-blend-mode: multiply; }
+  .c1 { width: 44vmin; height: 44vmin; border-radius: 50%; background: rgba(196, 64, 32, 0.72); top: 12%; right: 14%; }
+  .c2 { width: 30vmin; height: 30vmin; border-radius: 50%; background: rgba(232, 168, 56, 0.72); top: 38%; right: 6%; }
+  .t1 { width: 0; height: 0; border-left: 15vmin solid transparent; border-right: 15vmin solid transparent;
+        border-bottom: 26vmin solid rgba(30, 54, 82, 0.3); top: 4%; right: 30%; }
+  .r1 { width: 52vmin; height: 12vmin; background: rgba(30, 54, 82, 0.78); bottom: 10%; right: 8%; transform: rotate(-8deg); }
+  .r2 { width: 9vmin; height: 56vmin; background: rgba(70, 120, 110, 0.55); top: 6%; right: 4%; transform: rotate(14deg); }
+  main {
+    position: relative;
+    max-width: 380px;
+    padding: 12vh 0 0 8vw;
+  }
+  .tag { font-size: 13px; letter-spacing: 4px; color: #c44020; margin-bottom: 14px; }
+  h1 { margin: 0 0 20px; font-size: 44px; letter-spacing: 2px; }
+  p { margin: 0 0 12px; font-size: 16px; line-height: 1.9; color: #3d4b5c; }
+  .bar { width: 40px; height: 3px; background: #c44020; margin: 0 0 22px; }
+</style>
+</head>
+<body>
+  <div class="art">
+    <div class="shape c1"></div>
+    <div class="shape t1"></div>
+    <div class="shape c2"></div>
+    <div class="shape r2"></div>
+    <div class="shape r1"></div>
+  </div>
+  <main>
+    <div class="tag">老朱做饭</div>
+    <h1>一碗饭的火候</h1>
+    <div class="bar"></div>
+    <p>好吃的牛肉饭，靠的是汤底慢慢熬出来的味道。洋葱要炒到透亮，酱汁才会带出回甘。</p>
+    <p>米饭要刚出锅，盖上牛肉、浇一勺汁，趁热吃最香。</p>
+  </main>
+</body>
+</html>
